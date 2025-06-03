@@ -23,7 +23,8 @@ Servo motors exist to control torque, speed and position precisely. The part the
 **Mechanism of Feedback**
 
 Servo motors are distinguished by their feedback system, which guarantees that the motor precisely achieves the intended position. The driver is in charge of interpreting feedback data from the encoder or resolver of the motor and modifying its operation in real-time.
-Safety and Effectiveness
+
+**Safety and Effectiveness**
 
 Drivers offer a number of safety features to protect the motor and the system as a whole. Thermal protection, overvoltage protection, overcurrent protection, and more are among them. Furthermore, by modifying the power supply according to the load circumstances, drivers maximize the motor's efficiency while lowering heat production and energy consumption.
 
